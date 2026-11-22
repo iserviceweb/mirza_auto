@@ -1,28 +1,29 @@
-# Play - Free Tailwind CSS Template for Startup, Apps and SaaS
+# Mirza Auto Website
 
-Play is an open-source and free Tailwind CSS template co-created by TailGrids and UIdeck. This template specially crafted for SaaS, startup, business and software website.
-Play crafted in a way that you can use with almost all sort of web project. This is Tailwind CSS template built using [TailGrids](https://tailgrids.com/) components.
+The Mirza Auto website is a static site for sharing repair services, customer
+reviews, and appointment information.
 
-### This template crafted using 🥞 [TailGrids](https://tailgrids.com/) UI components
+## Run locally with VS Code
 
-### [🚀 View Demo](https://play-tailwind.tailgrids.com/)
+1. Open the `mirza_web` folder in VS Code.
+2. Install the **Live Server** extension by Ritwick Dey if it is not already
+   installed.
+3. Open `index.html`.
+4. Click **Go Live** in the VS Code status bar. The site opens in your browser.
 
-### [⬇️ Download Now](https://links.tailgrids.com/play-download)
+You can also right-click `index.html` in the Explorer and select **Open with
+Live Server**. To preview another page, such as `services.html` or
+`contact.html`, right-click that file and choose **Open with Live Server**.
 
-[![play-tailwind](https://cdn.tailgrids.com/play-tailwind.jpg)](https://play-tailwind.tailgrids.com/)
+For a normal preview, you do not need to install project dependencies or run a
+build command. The optional `npm run dev` script watches and rebuilds the
+Tailwind CSS when you are editing styles; it does not start the website.
 
-## 📃 License
+## Pages
 
-Play is an open-source template, you can use it with your personal or commercial projects without any attribution or backlink.
+- `index.html` — homepage
+- `about.html` — about page
+- `services.html` — services page
+- `contact.html` — contact page
 
-## 💙 Support
-
-You can always support this project by [Starring🌟 This Repository](https://github.com/tailgrids/play-tailwind)
-and sharing with friends. Also open an issue if you find bug or feel free to contribute by pull requests after fixing any issue or adding more values.
-
-### Update Logs: 2.0 - Nov 2023
-- Design refresh
-- New marketing section
-- Dark mode support
-- Code and performance optimization
-- Updated dependencies
+See [LICENSE](./LICENSE) for license details.
