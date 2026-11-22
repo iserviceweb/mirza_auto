@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 60" width="240" height="60" role="img" aria-label="Bosch">
+  <circle cx="32" cy="30" r="18" fill="none" stroke="#31343A" stroke-width="3.2"/>
+  <path d="M23 19v22M41 19v22M23 26h18M23 34h18" stroke="#31343A" stroke-width="3" stroke-linecap="round"/>
+  <text x="62" y="39" font-family="Arial, Helvetica, sans-serif" font-weight="800" font-size="28" letter-spacing="1.5" fill="#E00420">BOSCH</text>
+</svg>
