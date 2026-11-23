@@ -838,6 +838,9 @@
   .bg-gray-1 {
     background-color: var(--color-gray-1);
   }
+  .bg-gray-2 {
+    background-color: var(--color-gray-2);
+  }
   .bg-primary {
     background-color: var(--color-primary);
   }
